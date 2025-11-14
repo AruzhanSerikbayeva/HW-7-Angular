@@ -1,0 +1,20 @@
+/* src/app/pages/items/item-details.css */
+.item-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+}
+
+.item-details img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.item-details a {
+  color: #1691fd;
+  font-weight: bold;
+  text-decoration: none;
+}

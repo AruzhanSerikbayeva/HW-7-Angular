@@ -1,0 +1,72 @@
+.about-container {
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom left, #d9eff8, white);
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.txt {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.head {
+  font-size: 36px;
+  font-weight: 600;
+  color: #1691fd;
+}
+
+.subhead span {
+  font-size: 20px;
+  color: #ebab0c;
+}
+
+.txt p {
+  font-size: 16px;
+  color: #333;
+}
+
+.buttons .button {
+  padding: 10px 25px;
+  background-color: #1691fd;
+  color: white;
+  font-weight: bold;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+.bullets {
+  display: flex;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.bullets .b {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bullets span:first-child {
+  color: #1691fd;
+  font-weight: bold;
+}
+
+.img {
+  width: 45%;
+}
+
+.img img {
+  width: 100%;
+  height: auto;
+}
