@@ -1,0 +1,41 @@
+<div class="login-wrapper">
+  <form (ngSubmit)="onSubmit()">
+    <span class="title">Sign Up</span>
+
+    <!-- Ошибка -->
+    <div *ngIf="errorMsg" style="color:red; margin-bottom:10px;">
+      {{ errorMsg }}
+    </div>
+
+    <!-- Email -->
+    <input 
+      type="email" 
+      placeholder="Email Address" 
+      [(ngModel)]="email" 
+      name="email" 
+      required
+    >
+
+    <!-- Password -->
+    <input 
+      type="password" 
+      placeholder="Password" 
+      [(ngModel)]="password" 
+      name="password" 
+      required
+    >
+
+    <!-- Кнопка Sign Up -->
+    <div class="button">
+      <input type="submit" [value]="loading ? 'Loading...' : 'Sign Up'">
+      <span class="rip1"></span>
+      <span class="rip2"></span>
+    </div>
+
+    <!-- Ссылки -->
+    <div class="links">
+      <a routerLink="/login">Already have an account? Login</a>
+      <a href="#">Forgot your password?</a>
+    </div>
+  </form>
+</div>

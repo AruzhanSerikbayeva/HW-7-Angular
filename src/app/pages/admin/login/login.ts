@@ -1,6 +1,8 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { Router } from '@angular/router';
+import { AuthService } from '../../../services/auth.service';
 
 @Component({
   selector: 'app-login',
@@ -12,9 +14,22 @@ import { FormsModule } from '@angular/forms';
 export class LoginComponent {
   email = '';
   password = '';
+  loading = false;
+  errorMsg = '';
 
-  onSubmit() {
-    console.log('Email:', this.email, 'Password:', this.password);
-    alert('Login functionality will be added later.');
+  constructor(private auth: AuthService, private router: Router) {}
+
+  async onSubmit() {
+    this.loading = true;
+    this.errorMsg = '';
+
+    try {
+      await this.auth.login(this.email, this.password);
+      this.router.navigate(['/profile']);
+    } catch (e: any) {
+      this.errorMsg = e.message || 'Login failed';
+    }
+
+    this.loading = false;
   }
 }

@@ -1,0 +1,48 @@
+<div class="main-content">
+  <!-- Info Card -->
+  <div class="info-card">
+    <h2>Serikbayeva Aruzhan</h2>
+    <p><strong>Email:</strong> {{ (auth.currentUser$ | async)?.email || 'serikbayeva_05@internet.ru' }}</p>
+    <p><strong>UID:</strong> {{ (auth.currentUser$ | async)?.uid || 'N/A' }}</p>
+    <p><strong>Student ID:</strong> 22B030440</p>
+    <p><strong>University:</strong> KBTU, 4th year</p>
+
+    <!-- Logout -->
+    <button (click)="logout()" class="mt-4 px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600 transition">
+      Logout
+    </button>
+  </div>
+
+  <!-- Contact Card -->
+  <div class="contact-card">
+    <p>Phone: +7 747 563 7615</p>
+    <p>Email: serikbayeva_05@internet.ru</p>
+  </div>
+
+  <!-- Social Icons -->
+  <div class="social_wrapper">
+    <div class="social_icons">
+      <div class="square">
+        <a href="https://github.com/AruzhanSerikbayeva" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub Logo">
+        </a>
+      </div>
+      <div class="square">
+        <a href="https://www.linkedin.com/in/aruzhan-serikbayeva-0a8249313/" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn Logo">
+        </a>
+      </div>
+      <div class="square">
+        <a href="https://www.instagram.com/" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram Logo">
+        </a>
+      </div>
+      <div class="square">
+        <a href="https://t.me/" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Telegram Logo">
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+

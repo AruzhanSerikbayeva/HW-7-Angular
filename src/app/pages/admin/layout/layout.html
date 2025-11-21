@@ -4,8 +4,23 @@
     <li><a routerLink="/" routerLinkActive="active">Home</a></li>
     <li><a routerLink="/about" routerLinkActive="active">About</a></li>
     <li><a routerLink="/items" routerLinkActive="active">Items</a></li>
-    <li><a routerLink="/login" routerLinkActive="active">Login</a></li>
+    <li *ngIf="!(auth.currentUser$ | async)">
+      <a routerLink="/login" routerLinkActive="active">Login</a>
+    </li>
+    <li *ngIf="!(auth.currentUser$ | async)">
+      <a routerLink="/signup" routerLinkActive="active">Sign Up</a>
+    </li>
+    <li *ngIf="auth.currentUser$ | async">
+      <a routerLink="/profile" routerLinkActive="active">Profile</a>
+    </li>
+    <li *ngIf="auth.currentUser$ | async">
+      <a (click)="logout()" style="cursor:pointer;">Logout</a>
+    </li>
   </ul>
 </nav>
 
 <router-outlet></router-outlet>
+
+
+
+

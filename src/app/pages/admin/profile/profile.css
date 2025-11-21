@@ -1,0 +1,75 @@
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+/* Info Card */
+.info-card {
+  background-color: #ffffff;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  max-width: 500px;
+  margin-bottom: 30px;
+}
+
+.info-card h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.info-card p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+/* Contact Card */
+.contact-card {
+  background-color: #f0f4f8;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+  max-width: 400px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Social Icons */
+.social_wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.social_icons {
+  display: flex;
+  gap: 25px;
+}
+
+.square {
+  height: 70px;
+  width: 70px;
+  background-color: #f0f0f0;
+  transform: rotate(45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.square:hover {
+  transform: rotate(45deg) scale(1.1);
+  background-color: #4b79a1;
+}
+
+.square a img {
+  transform: rotate(-45deg);
+  width: 32px;
+  height: 32px;
+}
+.square:hover a img {
+  filter: brightness(0) invert(1);
+}

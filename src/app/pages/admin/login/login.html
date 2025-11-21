@@ -1,15 +1,40 @@
 <div class="login-wrapper">
   <form (ngSubmit)="onSubmit()">
     <span class="title">Sign In</span>
-    <input type="email" placeholder="Email Address" [(ngModel)]="email" name="email" required>
-    <input type="password" placeholder="Password" [(ngModel)]="password" name="password" required>
+
+    <!-- Ошибка логина -->
+    <div *ngIf="errorMsg" style="color:red; margin-bottom:10px;">
+      {{ errorMsg }}
+    </div>
+
+    <!-- Email -->
+    <input 
+      type="email" 
+      placeholder="Email Address" 
+      [(ngModel)]="email" 
+      name="email" 
+      required
+    >
+
+    <!-- Password -->
+    <input 
+      type="password" 
+      placeholder="Password" 
+      [(ngModel)]="password" 
+      name="password" 
+      required
+    >
+
+    <!-- Кнопка логина с ripple -->
     <div class="button">
-      <input type="submit" value="Login">
+      <input type="submit" [value]="loading ? 'Loading...' : 'Login'">
       <span class="rip1"></span>
       <span class="rip2"></span>
     </div>
+
+    <!-- Ссылки -->
     <div class="links">
-      <a href="#">Sign up</a>
+      <a routerLink="/signup">Sign up</a>
       <a href="#">Forgot your password?</a>
     </div>
   </form>
